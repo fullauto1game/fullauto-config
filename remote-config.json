@@ -1,0 +1,12 @@
+{
+  "_comment": "Full Auto remote config. Host this anywhere public and put its URL in REMOTE_CONFIG_URL in web/index.html. The game falls back to its built-in values if this is unreachable, so it is always safe to edit.",
+
+  "launchReward": false,
+
+  "comingSoon": [
+    { "title": "A NINTH SECTION",    "desc": "One more place to fight through, with its own boss and five rooms.", "when": "Planned", "live": true },
+    { "title": "ENDLESS LEADERBOARD","desc": "See how your best wave stacks up against everyone else.",            "when": "Planned", "live": true },
+    { "title": "MORE CLASS ABILITIES","desc": "New ultimates for the classes you already own.",                    "when": "Planned", "live": true },
+    { "title": "SEASONAL COSMETICS", "desc": "Limited-time outfits and weapon skins.",                             "when": "Planned", "live": true }
+  ]
+}
